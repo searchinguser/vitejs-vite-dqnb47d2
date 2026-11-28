@@ -1,0 +1,60 @@
+{
+  "title": "Chomp Wing",
+  "language": [
+    "en"
+  ],
+  "hook": "Flap past chomping bone totems",
+  "game_overview": "Guide Pip the Mini-Gorgon through living bone-totems in a twilight monster cavern with crisp tap-to-fly arcade physics.",
+  "artstyle": "cartoon",
+  "genre": "arcade",
+  "winning_condition": "Beat your personal best score and earn progression medals: Bronze (10+), Silver (25+), Gold (50+), and Monster Crown (100+).",
+  "losing_condition": "Colliding with any Living Bone-Totem pillar, Snap-Jaw mouth, or the jagged purple-stone rune ground.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "portrait"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": true,
+  "mobile_playable": true,
+  "tv_playable": false,
+  "content_descriptors": [],
+  "controls": [
+    {
+      "input": "Left-Click / Tap / Spacebar / Up-Arrow",
+      "action": "Flap upward with instant -8.2 px/frame impulse (60fps normalized) and snap pitch to -25 degrees."
+    },
+    {
+      "input": "Play Again Button / Spacebar / Tap (after 400ms cooldown)",
+      "action": "Reset the run from the Game Over scoreboard back to the Ready state."
+    },
+    {
+      "input": "Virtual Touch Flap Button (Mobile)",
+      "action": "Trigger upward flap on touch devices with zero scroll interference."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Design Pillars",
+      "content": "1. Crisp Zero-Delay Control: Exact 60fps-normalized gravity (0.48 px/frame^2) and instant upward flap (-8.2 px/frame) with zero input lag. 2. Thrilling Near-Misses: Circular hitbox (~15% smaller than visual sprite) rewards daring passes between snapping jaws. 3. High-Contrast Monster Art & Synth Juice: Custom 2D sprites, cavern background, and rune floor paired with procedural particle effects and Web Audio API synthesis.",
+      "summary": "Precision arcade reflex, custom 2D monster art, and tactile audiovisual juice."
+    },
+    {
+      "title": "Visual Hierarchy & Layering",
+      "content": "Layer Separation: Custom twilight underground cavern background (cavern_background) featuring glowing purple crystals, crescent blood-moon, and monster-ribcage mountain silhouettes layered with subtle drifting mist and parallax depth; lethal foreground floor (rune_ground_tile) scrolling at 3.1 px/frame with jagged purple stone and glowing runes. Obstacle Affordance: Top and bottom Living Bone-Totems (obstacle_totem_top, obstacle_totem_bottom) use high-contrast gnarled obsidian-and-moss textures with bright ivory teeth and glowing teal gums at the gap lips so threats read unmistakably against the cavern. HUD Overlay Integration: Large, crisp score counter centered at the top of the screen out of Pip's horizontal lane, with translucent styling and zero clutter.",
+      "summary": "High-contrast foreground sprites separated from a twilight cavern backdrop."
+    },
+    {
+      "title": "Characters & Enemies",
+      "content": "Player - Pip the Mini-Gorgon (pip_player spritesheet): Cute round deep-violet cyclops bat-monster facing right with small bat wings (AVIAN_IDLE and BIRD_FLY animations), curved cream horns, a glowing amber eye, and a tiny underbite fang. Obstacles - Living Bone-Totems & Snap-Jaws (obstacle_totem_top and obstacle_totem_bottom): Gnarled obsidian-and-moss pillars capped by menacing snapping monster jaws with glowing teal gums and jagged ivory teeth. Environment - Twilight Cavern & Rune Ground (cavern_background and rune_ground_tile): Seamless scrolling cavern backdrop and jagged purple-stone rune floor. Audio: 100% Web Audio API procedural synthesis (no external audio files).",
+      "summary": "Custom 2D sprites for Pip the Mini-Gorgon, Bone-Totem Snap-Jaws, cavern backdrop, and rune floor."
+    }
+  ]
+}

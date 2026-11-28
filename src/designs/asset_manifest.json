@@ -1,0 +1,75 @@
+[
+  {
+    "id": "cavern_background",
+    "name": "Twilight Monster Cavern",
+    "art_style": "cartoon",
+    "category": null,
+    "media_type": "image_background",
+    "description": "Twilight Monster Cavern",
+    "aspect_ratio": "16:9",
+    "usage": "Scrolling parallax cavern background rendered behind the obstacles and player.",
+    "chroma_key": false,
+    "prompt": "A wide panoramic deep twilight underground monster cavern scene with an indigo-to-violet gradient sky, a glowing crescent blood-moon, distant jagged monster-ribcage mountain silhouettes, glowing purple crystal clusters, and twisted giant mushroom trees, designed to tile seamlessly horizontally from left edge to right edge. Side-profile view.",
+    "actions": null,
+    "resolution": null
+  },
+  {
+    "id": "obstacle_totem_bottom",
+    "name": "Bottom Bone-Totem Snap-Jaw",
+    "art_style": "cartoon",
+    "category": null,
+    "media_type": "image_other",
+    "description": "Bottom Bone-Totem Snap-Jaw",
+    "aspect_ratio": "1:1",
+    "usage": "Lower obstacle pillar anchored above the rune ground extending upward to the bottom edge of the playable gap.",
+    "chroma_key": true,
+    "prompt": "A tall, slender vertical rectangular pillar of gnarled dark obsidian stone overgrown with dark green cave moss, topped with a wide snapping monster jaw with glowing teal gums and sharp jagged ivory teeth pointing upward, centered with generous empty margins around the pillar. Side-profile view.",
+    "actions": null,
+    "resolution": null
+  },
+  {
+    "id": "rune_ground_tile",
+    "name": "Jagged Rune Stone Floor",
+    "art_style": "cartoon",
+    "category": null,
+    "media_type": "image_other",
+    "description": "Jagged Rune Stone Floor",
+    "aspect_ratio": "1:1",
+    "usage": "Lethal foreground floor tile scrolling continuously from right to left at 3.1 px/frame; colliding with it triggers Game Over.",
+    "chroma_key": true,
+    "prompt": "A wide, low-profile horizontal rectangular slab of jagged dark purple cavern rock with rough craggy top edges and glowing violet arcane runes carved along the stone face, designed to tile seamlessly from left edge to right edge, centered with generous empty margins above and below. Side-profile view.",
+    "actions": null,
+    "resolution": null
+  },
+  {
+    "id": "obstacle_totem_top",
+    "name": "Top Bone-Totem Snap-Jaw",
+    "art_style": "cartoon",
+    "category": null,
+    "media_type": "image_other",
+    "description": "Top Bone-Totem Snap-Jaw",
+    "aspect_ratio": "1:1",
+    "usage": "Upper obstacle pillar anchored to the top of the screen extending downward to the top edge of the playable gap.",
+    "chroma_key": true,
+    "prompt": "A tall, slender vertical rectangular pillar of gnarled dark obsidian stone overgrown with dark green cave moss, ending at the bottom in a wide snapping monster jaw with glowing teal gums and sharp jagged ivory teeth pointing downward, centered with generous empty margins around the pillar. Side-profile view.",
+    "actions": null,
+    "resolution": null
+  },
+  {
+    "id": "pip_player",
+    "name": "Pip the Mini-Gorgon",
+    "art_style": "cartoon",
+    "category": null,
+    "media_type": "spritesheet",
+    "description": "Pip the Mini-Gorgon",
+    "aspect_ratio": "1:1",
+    "usage": "Main playable character controlled by the player; uses AVIAN_IDLE for gentle hovering in READY state and BIRD_FLY when flapping upward and gliding through gaps.",
+    "chroma_key": true,
+    "prompt": "A plump, spherical deep-violet cartoon monster creature with a compact round body, two small leathery bat-like wings on its back, two short curved cream horns on top of its head, a single large round glowing amber cyclops eye in the center of its face, and one small white underbite fang, centered with generous empty space around its silhouette.",
+    "actions": [
+      "AVIAN_IDLE",
+      "BIRD_FLY"
+    ],
+    "resolution": null
+  }
+]
